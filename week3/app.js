@@ -65,3 +65,23 @@ const numOne = [10, 20, 30];
 const numTwo = [40, 50, 60];
 const total = [...numOne, ...numTwo];
 console.log(total);
+
+
+// Rest parameters  ...รวมเป็น Array 
+function user( ...userData ) { 
+    console.log(userData);
+}
+
+user("tum", "400", "techer", "playing", "watching")
+
+function person( firstName, lastName, ...hobbies ) { 
+    console.log(firstName)
+    console.log(lastName)
+    console.log(hobbies)
+}
+
+
+person( "sitthikorn", "Mangkala",
+    "Programming", "football"
+)
+
